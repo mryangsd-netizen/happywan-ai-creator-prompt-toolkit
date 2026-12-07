@@ -1,0 +1,5 @@
+site_name: "HappyWan AI Technical Documentation"
+site_url: "https://happywanai.co/"
+docs_dir: rtd-docs
+nav:
+  - Overview: index.md
